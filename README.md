@@ -4,7 +4,7 @@
 
 [![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org/) [![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
 
-> Building privacy infrastructure so healthcare data can power AI -- without compromising patient trust. De-identifying clinical notes, medical imaging, and audio at scale.
+> Building privacy infrastructure so healthcare data can power AI. De-identifying clinical notes, medical imaging, and audio at scale.
 
 ## Current Focus
 
